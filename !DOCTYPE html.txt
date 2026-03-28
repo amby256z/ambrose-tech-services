@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional IT Services - Web Development, Microsoft Office, Graphic Design, Computer Repair, Custom Software, and IT Consulting">
+    <meta name="keywords" content="IT services, web development, graphic design, computer repair, custom software, Microsoft Office, system design">
+    <meta name="author" content="Ambrose Egwang">
+    <title>Ambrose Egwang | Professional IT Services & Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="#home">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>AmbroseTech</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Your Trusted <span class="highlight">IT Solutions</span> Partner</h1>
+                    <h2>Ambrose Egwang</h2>
+                    <p>Delivering excellence in Web Development, Microsoft Office Solutions, Graphic Design, Computer Repair, Custom Software, and System Design. Transforming your technology challenges into powerful business solutions.</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-primary">Explore Services</a>
+                        <a href="#contact" class="btn btn-secondary">Get Free Consultation</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <h3>100+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h3>24/7</h3>
+                            <p>Support Available</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-badge">
+                        <i class="fas fa-cogs"></i>
+                        <p>Professional IT Consultant</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Your dedicated IT professional with years of experience</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Why Choose Me?</h3>
+                    <p>I'm Ambrose Egwang, a passionate IT professional dedicated to providing comprehensive technology solutions. With expertise spanning multiple IT domains, I bring a unique combination of technical skills and business understanding to every project.</p>
+                    <p>My approach combines technical excellence with personalized service, ensuring that every solution is tailored to meet your specific needs. Whether you need a stunning website, efficient software, or reliable computer repairs, I deliver quality results that drive business growth.</p>
+                    
+                    <div class="expertise-areas">
+                        <h4>Areas of Expertise:</h4>
+                        <div class="expertise-grid">
+                            <div class="expertise-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Full-Stack Web Development</span>
+                            </div>
+                            <div class="expertise-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Microsoft Office Solutions</span>
+                            </div>
+                            <div class="expertise-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Creative Graphic Design</span>
+                            </div>
+                            <div class="expertise-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Hardware & Software Repair</span>
+                            </div>
+                            <div class="expertise-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Custom Business Software</span>
+                            </div>
+                            <div class="expertise-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>System Architecture Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <i class="fas fa-code"></i>
+                        <div class="stat-info">
+                            <h3>5+ Years</h3>
+                            <p>Experience</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-users"></i>
+                        <div class="stat-info">
+                            <h3>50+</h3>
+                            <p>Satisfied Clients</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-trophy"></i>
+                        <div class="stat-info">
+                            <h3>100+</h3>
+                            <p>Projects Delivered</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-clock"></i>
+                        <div class="stat-info">
+                            <h3>24/7</h3>
+                            <p>Support Available</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Services</h2>
+                <p class="section-subtitle">Comprehensive IT solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Custom websites, e-commerce solutions, responsive designs, and web applications that drive business growth.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> E-commerce Solutions</li>
+                        <li><i class="fas fa-check"></i> CMS Integration</li>
+                        <li><i class="fas fa-check"></i> SEO Optimization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <h3>Microsoft Office Packages</h3>
+                    <p>Professional training and solutions for Word, Excel, PowerPoint, Outlook, and Office 365 integration.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Advanced Excel Formulas</li>
+                        <li><i class="fas fa-check"></i> PowerPoint Presentations</li>
+                        <li><i class="fas fa-check"></i> Word Document Automation</li>
+                        <li><i class="fas fa-check"></i> Office 365 Setup</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Creative designs for logos, branding, marketing materials, and visual content that captures attention.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Logo & Branding</li>
+                        <li><i class="fas fa-check"></i> Business Cards</li>
+                        <li><i class="fas fa-check"></i> Social Media Graphics</li>
+                        <li><i class="fas fa-check"></i> Print Materials</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Computer Repair & Maintenance</h3>
+                    <p>Hardware repair, software troubleshooting, virus removal, and preventive maintenance services.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Hardware Diagnostics</li>
+                        <li><i class="fas fa-check"></i> Virus & Malware Removal</li>
+                        <li><i class="fas fa-check"></i> Data Recovery</li>
+                        <li><i class="fas fa-check"></i> System Optimization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3>Custom Software Solutions</h3>
+                    <p>Tailored software applications designed specifically for your business processes and requirements.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Business Management Systems</li>
+                        <li><i class="fas fa-check"></i> Inventory Management</li>
+                        <li><i class="fas fa-check"></i> CRM Solutions</li>
+                        <li><i class="fas fa-check"></i> POS Systems</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>System Design & Architecture</h3>
+                    <p>Scalable system design, network architecture, and IT infrastructure planning for businesses.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Network Setup</li>
+                        <li><i class="fas fa-check"></i> Server Configuration</li>
+                        <li><i class="fas fa-check"></i> Cloud Solutions</li>
+                        <li><i class="fas fa-check"></i> Database Design</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity Solutions</h3>
+                    <p>Protect your business with comprehensive security assessments and implementation.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Security Audits</li>
+                        <li><i class="fas fa-check"></i> Firewall Setup</li>
+                        <li><i class="fas fa-check"></i> Data Encryption</li>
+                        <li><i class="fas fa-check"></i> Security Training</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>IT Training & Consulting</h3>
+                    <p>Professional IT training and strategic consulting to help your business leverage technology.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Staff Training</li>
+                        <li><i class="fas fa-check"></i> Technology Consulting</li>
+                        <li><i class="fas fa-check"></i> Digital Transformation</li>
+                        <li><i class="fas fa-check"></i> IT Strategy</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Recent Projects</h2>
+                <p class="section-subtitle">Some of my best work across different domains</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="software">Software</button>
+                <button class="filter-btn" data-filter="design">Graphic Design</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-featured online store with payment integration</p>
+                        <span class="portfolio-category">Web Development</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="software">
+                    <div class="portfolio-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Inventory Management System</h3>
+                        <p>Custom software for retail business</p>
+                        <span class="portfolio-category">Custom Software</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Corporate Brand Identity</h3>
+                        <p>Complete branding package for a startup</p>
+                        <span class="portfolio-category">Graphic Design</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>School Management System</h3>
+                        <p>Web-based platform for educational institutions</p>
+                        <span class="portfolio-category">Web Development</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="software">
+                    <div class="portfolio-image">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Clinic Management Software</h3>
+                        <p>Patient records and appointment system</p>
+                        <span class="portfolio-category">Custom Software</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Mobile App UI Design</h3>
+                        <p>Modern interface design for a fintech app</p>
+                        <span class="portfolio-category">Graphic Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss your project and find the perfect solution</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p><a href="tel:0777631638">0777631638</a></p>
+                            <p class="hours">Available: Mon-Sat, 8AM - 8PM</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:ambroseegwang5@gmail.com">ambroseegwang5@gmail.com</a></p>
+                            <p>Response within 24 hours</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Support Hours</h3>
+                            <p>24/7 Emergency Support</p>
+                            <p>Regular: Mon-Fri, 9AM - 6PM</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Service Area</h3>
+                            <p>Remote & On-site Available</p>
+                            <p>Nationwide Service</p>
+                        </div>
+                    </div>
+                    <div class="social-connect">
+                        <h3>Connect With Me</h3>
+                        <div class="social-links">
+                            <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Your Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <select id="service">
+                            <option value="">Select Service Interested In</option>
+                            <option value="web">Web Development</option>
+                            <option value="microsoft">Microsoft Office</option>
+                            <option value="graphic">Graphic Design</option>
+                            <option value="repair">Computer Repair</option>
+                            <option value="software">Custom Software</option>
+                            <option value="system">System Design</option>
+                            <option value="other">Other IT Services</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Tell me about your project or IT needs..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fas fa-paper-plane"></i></button>
+                    <p class="form-note">I'll get back to you within 24 hours</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Clients Say</h2>
+                <p class="section-subtitle">Trusted by businesses and individuals</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Ambrose delivered an excellent e-commerce website for my business. Professional, timely, and the quality exceeded my expectations."</p>
+                    <div class="client-info">
+                        <h4>John Mukasa</h4>
+                        <p>Business Owner</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"The custom inventory software developed by Ambrose transformed our operations. Highly recommend his services!"</p>
+                    <div class="client-info">
+                        <h4>Sarah Nambi</h4>
+                        <p>Retail Manager</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"Great graphic design work and excellent computer repair service. Very knowledgeable and reliable professional."</p>
+                    <div class="client-info">
+                        <h4>David Okello</h4>
+                        <p>Entrepreneur</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your IT Experience?</h2>
+                <p>Get professional IT solutions tailored to your needs. Contact me today for a free consultation!</p>
+                <a href="#contact" class="btn btn-primary">Get Started Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AmbroseTech</h3>
+                    <p>Your trusted partner for comprehensive IT solutions. Delivering excellence in technology services.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Microsoft Office Solutions</li>
+                        <li>Graphic Design</li>
+                        <li>Computer Repair</li>
+                        <li>Custom Software</li>
+                        <li>System Design</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> 0777631638</p>
+                    <p><i class="fas fa-envelope"></i> ambroseegwang5@gmail.com</p>
+                    <p><i class="fas fa-clock"></i> 24/7 Support Available</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ambrose Egwang - Professional IT Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
